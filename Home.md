@@ -1,1 +1,5 @@
-Welcome to the FlowerAngelLib wiki!
+欢迎来到小花仙百科！
+
+在这里你可以查阅与小花仙动漫有关的资料。
+
+（加*号的是自创元素）
